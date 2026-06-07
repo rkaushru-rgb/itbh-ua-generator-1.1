@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Google AI Studio App</title>
+    <script>
+      // Self-healing patch for sandboxed environments (like iframes) where external scripts/extensions
+      // attempt to monkey-patch or intercept fetch but the default window.fetch has only a getter.
+      try {
+        let currentFetch = window.fetch;
+        Object.defineProperty(window, 'fetch', {
+          get() {
+            return currentFetch;
+          },
+          set(val) {
+            currentFetch = val;
+          },
+          configurable: true,
+          enumerable: true
+        });
+      } catch (e) {
+        console.warn("Could not redefine window.fetch with getter/setter:", e);
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-BdCkKSXJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-W491Q2Q-.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+

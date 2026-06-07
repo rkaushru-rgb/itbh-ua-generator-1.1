@@ -1,0 +1,6 @@
+{
+  "name": "User Agent Generator",
+  "description": "An advanced multi-selection, duplicate-free User Agent generator featuring live geolocation tracking and starry night background, optimized for IT Tech Brothers Hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
